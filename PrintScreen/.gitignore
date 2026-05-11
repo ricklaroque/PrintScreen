@@ -1,0 +1,12 @@
+node_modules/
+package.json
+package-lock.json
+11.14.1
+npm
+py
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
