@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+PrintScreen/node_modules/
+PrintScreen/package.json
+PrintScreen/package-lock.json
+PrintScreen/11.14.1
+PrintScreen/npm
+PrintScreen/py
